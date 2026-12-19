@@ -1,0 +1,25 @@
+{
+  "universityId": 3,
+  "universityName": "COMSATS",
+  "sourceUrl": "https://ww2.comsats.edu.pk/scholarships/",
+  "sourceType": "html",
+  "detectedAt": "2026-12-19T23:44:02.099Z",
+  "previousSnapshot": "/home/runner/work/AdmitPak/AdmitPak/data/source-snapshots/3-comsats-scholarships-1797152445198.json",
+  "currentSnapshot": "/home/runner/work/AdmitPak/AdmitPak/data/source-snapshots/3-comsats-scholarships-1797723842099.json",
+  "previousContentHash": "95600377fc2bd450c2979366e5443709f0a1236db51f3852b9ab5cf887f41872",
+  "currentContentHash": "4bd038eafe185782ce7d81444d0763ad03535429b3cdbddade93131ecae86513",
+  "changeStatus": "changed",
+  "reviewStatus": "pending",
+  "fieldChanges": [],
+  "tableChanges": [],
+  "evidence": {
+    "previousContent": "comsats.edu.pk | 522: Connection timed out Connection timed out Error code 522 Visit cloudflare.com for more information. 2026-12-13 09:00:43 UTC You Browser Working San Jose Cloudflare Working ww2.comsats.edu.pk Host Error What happened? The initial connection between Cloudflare's network and the origin web server timed out. As a result, the web page can not be displayed. What can I do? If you're a visitor of this website: Please try again in a few minutes. If you're the owner of this website: Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources. Additional troubleshooting information here. Cloudflare Ray ID: a693c735eff2ebeb • Your IP: Click to reveal 172.185.150.245 • Performance &amp; security by Cloudflare",
+    "currentContent": "404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+  },
+  "verification": {
+    "verifiedBy": null,
+    "verifiedAt": null,
+    "decision": null,
+    "notes": null
+  }
+}

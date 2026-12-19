@@ -1,0 +1,14 @@
+{
+  "universityId": 3,
+  "universityName": "COMSATS",
+  "sourceId": "comsats-scholarships",
+  "sourceUrl": "https://ww2.comsats.edu.pk/scholarships/",
+  "sourceType": "html",
+  "retrievedAt": "2026-12-19T23:44:02.099Z",
+  "contentHash": "4bd038eafe185782ce7d81444d0763ad03535429b3cdbddade93131ecae86513",
+  "extractionMethod": "html-text",
+  "content": "404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+  "structuredData": {
+    "tables": []
+  }
+}
